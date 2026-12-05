@@ -15,7 +15,6 @@
   <text x="606" y="54" font-family="sans-serif" font-size="12" fill="#FFFFFF">Sep</text>
   <text x="662" y="54" font-family="sans-serif" font-size="12" fill="#FFFFFF">Oct</text>
   <text x="718" y="54" font-family="sans-serif" font-size="12" fill="#FFFFFF">Nov</text>
-  <rect x="46" y="114" width="11" height="11" rx="2" ry="2" fill="#161b22"><title>2025-12-05: 0</title></rect>
   <rect x="46" y="128" width="11" height="11" rx="2" ry="2" fill="#161b22"><title>2025-12-06: 0</title></rect>
   <rect x="46" y="142" width="11" height="11" rx="2" ry="2" fill="#509cbc"><title>2025-12-07: 1.02028</title></rect>
   <rect x="60" y="58" width="11" height="11" rx="2" ry="2" fill="#3d7189"><title>2025-12-08: 0.859167</title></rect>
@@ -380,6 +379,7 @@
   <rect x="774" y="86" width="11" height="11" rx="2" ry="2" fill="#161b22"><title>2026-12-02: 0</title></rect>
   <rect x="774" y="100" width="11" height="11" rx="2" ry="2" fill="#161b22"><title>2026-12-03: 0</title></rect>
   <rect x="774" y="114" width="11" height="11" rx="2" ry="2" fill="#3d7189"><title>2026-12-04: 0.928735</title></rect>
+  <rect x="774" y="128" width="11" height="11" rx="2" ry="2" fill="#3d7189"><title>2026-12-05: 0.975657</title></rect>
   <text x="46" y="175" font-family="sans-serif" font-size="9" fill="#FFFFFF">Less</text>
   <rect x="70" y="165" width="11" height="11" rx="2" ry="2" fill="#161b22"/>
   <rect x="83" y="165" width="11" height="11" rx="2" ry="2" fill="#294655"/>
